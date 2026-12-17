@@ -142,7 +142,7 @@ class DataStream:
                 f"{proc.proc_name}: "
                 f"total {proc.total} items processed, "
                 f"remaining {len(proc.content)} on processor"
-                )
+            )
 
 
 def data_stream():
@@ -161,7 +161,7 @@ def data_stream():
         ],
         42,
         ['Hi', 'five']
-        ]
+    ]
 
     print("=== Code Nexus - Data Stream ===\n")
 
